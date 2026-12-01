@@ -1,5 +1,5 @@
 # Mon site CV
-Site CV personnel réalisé en HTML, CSS et JavaScript.
+Description : portfolio de développeur web.
 <<<<<<< HEAD
 Statut : version main
 =======
