@@ -1,5 +1,9 @@
 # Mon site CV
+<<<<<<< HEAD
 Description : CV en ligne et vitrine de mes compétences.
+=======
+Description : portfolio de développeur web.
+>>>>>>> conflit-description
 <<<<<<< HEAD
 Statut : version main
 =======
