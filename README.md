@@ -1,6 +1,6 @@
 # Mon site CV
 Site CV personnel réalisé en HTML, CSS et JavaScript.
-Statut : en construction
+Statut : version main
 
 ## Fichiers
 - index.html : page d'accueil
