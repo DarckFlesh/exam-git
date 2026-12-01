@@ -1,5 +1,5 @@
 # Mon site CV
-Site CV personnel réalisé en HTML, CSS et JavaScript.
+Description : CV en ligne et vitrine de mes compétences.
 <<<<<<< HEAD
 Statut : version main
 =======
